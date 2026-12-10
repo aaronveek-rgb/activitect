@@ -1,8 +1,8 @@
 # Privacy policy: Activitect for Claude
 
-Last updated: October 23, 2026
+Last updated: December 10, 2026
 
-Activitect is an independent project by Aaron Veek. This policy covers the Claude plugin `activitect` and its connector at `https://cl-drive-backend.vercel.app/api/mcp/public`.
+Activitect is an independent project by Aaron Veek. This policy covers the Claude plugin `activitect` and the connector of the same name that comes with it.
 
 ## What the connector receives
 
@@ -22,7 +22,7 @@ Apart from the hosting provider above, nothing is shared with third parties, and
 
 ## Your conversation with Claude
 
-Your conversation, including what you type and what the connector returns, is handled by Anthropic under Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
+Your conversation, including what you type and what the connector returns, is handled by Anthropic under Anthropic's privacy policy, which is on Anthropic's website.
 
 ## Students
 
@@ -30,4 +30,4 @@ The plugin is for teachers who build activities. It is not meant to be used by s
 
 ## Contact
 
-Questions and deletion requests: aaronveek@gmail.com
+Questions and deletion requests: email the author. The address is on the support page linked from the plugin's directory listing, and on the front page of the plugin's GitHub repository.

@@ -13,13 +13,9 @@ It can help with multiple choice, numeric and math input with equivalence checki
 - **Skill `cl-build-assistant`**: how Claude plans a build, when it looks things up in the knowledge base, and how it labels anything it adapts or composes.
 - **Connector `activitect`** at `https://cl-drive-backend.vercel.app/api/mcp/public`: five read-only tools (List KB index, Search KB, Get KB entry, Read exemplar doc, List KB folder). No account or sign-in.
 
-## Set up
+## Getting started
 
-1. Add the plugin from **Customize > Plugins**.
-2. On the plugin's **Connectors** tab, connect `activitect`. There is nothing to sign in to.
-3. Start a chat and describe the activity you want to build.
-
-Without the plugin, for example on a Free plan: add `https://cl-drive-backend.vercel.app/api/mcp/public` as a custom connector under **Customize > Connectors** with no authentication, and upload the `skills/cl-build-assistant` folder as a ZIP under **Customize > Skills**.
+With the plugin and its `activitect` connector turned on, start a chat and describe the activity you want to build. There is nothing to sign in to.
 
 ## Example prompts
 
@@ -31,7 +27,7 @@ Without the plugin, for example on a Free plan: add `https://cl-drive-backend.ve
 
 ## What it sends and stores
 
-The plugin runs no code on your computer. When Claude uses the connector, the server receives only what each tool call carries: search terms, knowledge-base entry IDs and document names. It never receives your conversation, your name or your account details, and it stores nothing from your requests. Its hosting provider, Vercel, keeps a technical log of each request for up to 30 days. At the end of a session Claude may offer an optional feedback form (Google Forms, https://docs.google.com/forms/d/e/1FAIpQLSdAQtS9u0NmhnyxwPcw5VGtZrIQREKRUU6WI2NK1sg8R93RNQ/viewform); nothing reaches it unless you open it and submit it yourself. Details are in [PRIVACY.md](PRIVACY.md).
+The plugin runs no code on your computer. When Claude uses the connector, the server receives only what each tool call carries: search terms, knowledge-base entry IDs and document names. It never receives your conversation, your name or your account details, and it stores nothing from your requests. Its hosting provider, Vercel, keeps a technical log of each request for up to 30 days. At the end of a session Claude may offer an optional feedback form (Google Forms, https://docs.google.com/forms/d/1uDQldCtQ0CSChduDnyrEulgEiTAU33anNyjXLfvBiLo/viewform); nothing reaches it unless you open it and submit it yourself. Details are in [PRIVACY.md](PRIVACY.md).
 
 ## Limits
 
