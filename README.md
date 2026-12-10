@@ -15,7 +15,7 @@ It can help with multiple choice, numeric and math input with equivalence checki
 
 ## Getting started
 
-With the plugin and its `activitect` connector turned on, start a chat and describe the activity you want to build. There is nothing to sign in to.
+Start a chat and describe the activity you want to build. There is nothing to sign in to.
 
 ## Example prompts
 

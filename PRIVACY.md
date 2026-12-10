@@ -30,4 +30,4 @@ The plugin is for teachers who build activities. It is not meant to be used by s
 
 ## Contact
 
-Questions and deletion requests: email the author. The address is on the support page linked from the plugin's directory listing, and on the front page of the plugin's GitHub repository.
+Questions and deletion requests: email the author. The address is on the support page linked from the plugin's directory listing.

@@ -12,8 +12,8 @@ Activitect is a free, independent project by Aaron Veek. It is not affiliated wi
 
 ## No warranty
 
-The plugin, its connector and its knowledge base are provided as is, without warranty of any kind, under the MIT license that comes with the plugin. Any of them may change or stop at any time.
+The plugin, its connector and its knowledge base are provided as is, without warranty of any kind, under the MIT terms that come with the plugin. Any of them may change or stop at any time.
 
 ## Privacy and contact
 
-How the connector handles requests is described in [PRIVACY.md](PRIVACY.md). Questions: email the author. The address is on the support page linked from the plugin's directory listing.
+How the connector handles requests is described in the plugin's privacy policy. Questions: email the author. The address is on the support page linked from the plugin's directory listing.
