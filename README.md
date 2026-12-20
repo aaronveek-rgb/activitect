@@ -4,7 +4,7 @@ Build custom activities in Amplify Classroom (formerly Desmos Classroom) with he
 
 Activitect is an independent project by Aaron Veek, not affiliated with, endorsed by or sponsored by Desmos, Amplify or Anthropic.
 
-It draws on a curated, read-only knowledge base of CL patterns, conventions and known pitfalls, and reproduces CL from it exactly. Anything it composes beyond a verified pattern is labeled unverified, with what to check. It works for experienced CL authors (terse and peer-level) and for teachers new to CL (one step at a time).
+It draws on a curated, read-only knowledge base of CL patterns, conventions and known pitfalls, and reproduces CL from it exactly. Anything it composes beyond a verified pattern is labeled unverified, with what to check. You don't need to know CL. If you'd like to test as you go, ask it to give you one component at a time.
 
 It can help with multiple choice, numeric and math input with equivalence checking, tables, graphs, choice grids, feedback and hints, randomized practice, rounds and levels, timed phases, and progress tracking across screens.
 
@@ -15,15 +15,17 @@ It can help with multiple choice, numeric and math input with equivalence checki
 
 ## Getting started
 
-Start a chat and describe the activity you want to build. There is nothing to sign in to.
+Start a chat and describe the activity you want to build. There is nothing to sign in to. For an activity with more than one screen or more than 8 components, it first shows a short plan and asks whether to go ahead.
+
+New to building activities in Amplify Classroom? This video shows a whole build, from finding the plugin to the Assign button: https://youtu.be/lRbuvNcM53s. It was recorded in a different chat app, but the steps in Amplify Classroom are the same.
 
 ## Example prompts
 
-- I'm an experienced Desmos activity builder. Build one SBAC-style practice slide: three rounds of randomized problems with a streak counter, then a locked mixed round.
-- I'm an experienced Desmos activity builder. Build a Tower of Hanoi activity: three pegs, students click to move disks, and it counts moves and says when they've solved it.
-- I'm an experienced Desmos activity builder. My CL sets r = randomGenerator() and then uses r.randomInt(1,10), and it doesn't work. Why?
+- Build one SBAC-style practice slide: three rounds of randomized problems with a streak counter, then a locked mixed round.
+- Build a Tower of Hanoi activity: three pegs, students click to move disks, and it counts moves and says when they've solved it.
+- My CL sets r = randomGenerator() and then uses r.randomInt(1,10), and it doesn't work. Why?
 - How does the builder work under the hood?
-- I'm an experienced Desmos activity builder. How do I make a summary slide that shows each student's progress from the earlier practice slides?
+- How do I make a summary slide that shows each student's progress from the earlier practice slides?
 
 ## What it sends and stores
 
