@@ -1,6 +1,6 @@
 {
   "name": "activitect",
-  "displayName": "Activitect: CL for Desmos & Amplify",
+  "displayName": "Activitect: Desmos/Amplify CL",
   "version": "1.0.10",
   "description": "Plans custom activities for Amplify Classroom (formerly Desmos Classroom) and writes their Computation Layer (CL) code from a curated, read-only knowledge base.",
   "author": {

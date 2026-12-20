@@ -1,4 +1,4 @@
-# Activitect: CL for Desmos & Amplify
+# Activitect: Desmos/Amplify CL
 
 Build custom activities in Amplify Classroom (formerly Desmos Classroom) with help from Claude. Describe the activity you want in ordinary words: what you're teaching and how students should work through it. Activitect plans the screens and components, writes the Computation Layer (CL) code for each one, and tells you how to test every step in the activity builder.
 
