@@ -1,8 +1,8 @@
 # Privacy policy: Activitect for Claude
 
-Last updated: December 10, 2026
+Last updated: December 20, 2026
 
-Activitect is an independent project by Aaron Veek. This policy covers the Claude plugin `activitect` and the connector of the same name that comes with it.
+Activitect is an independent project by Aaron Veek. This policy covers the Activitect plugin for Claude and its connector.
 
 ## What the connector receives
 
