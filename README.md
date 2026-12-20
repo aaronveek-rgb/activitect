@@ -17,8 +17,6 @@ It can help with multiple choice, numeric and math input with equivalence checki
 
 Start a chat and describe the activity you want to build. There is nothing to sign in to. For an activity with more than one screen or more than 8 components, it first shows a short plan and asks whether to go ahead.
 
-New to building activities in Amplify Classroom? This video shows a whole build, from finding the plugin to the Assign button: https://youtu.be/lRbuvNcM53s. It was recorded in a different chat app, but the steps in Amplify Classroom are the same.
-
 ## Example prompts
 
 - Build one SBAC-style practice slide: three rounds of randomized problems with a streak counter, then a locked mixed round.
