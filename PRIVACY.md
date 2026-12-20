@@ -20,6 +20,10 @@ The connector stores nothing from your requests. Its hosting provider, Vercel, k
 
 Apart from the hosting provider above, nothing is shared with third parties, and nothing is sold or used for advertising. Support email and feedback-form answers that you choose to send travel through Google (Gmail and Google Forms) to the author.
 
+## The Amplify build (optional)
+
+If Claude in Chrome is connected and you choose to have Claude build an activity in your Amplify Classroom account, the plugin's build skill works in a tab of your own browser through Claude in Chrome. It runs helper scripts in that tab to add and name components and paste the CL, and it opens only the activity it builds, never a class, a dashboard or student work. You sign in to Amplify yourself; the skill never types or keeps a password. What Claude in Chrome reads in that tab is part of your conversation with Claude, described below. The connector receives nothing from the build, and nothing from it is sent to the author.
+
 ## Your conversation with Claude
 
 Your conversation, including what you type and what the connector returns, is handled by Anthropic under Anthropic's privacy policy, which is on Anthropic's website.
