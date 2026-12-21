@@ -36,8 +36,8 @@ Any failed check stops the build and offers "Give me the code to paste" instead.
 
 - Claude in Chrome answers, and a new tab of your own opens. If the teacher's Claude is a district or Enterprise seat where Chrome access is turned off, say so and offer the paste path. If Claude in Chrome doesn't answer, ask the teacher to open Chrome and check that the extension is connected, then try again.
 - The teacher is signed in to Amplify Classroom (rule 1).
-- Open the editor, then send the whole of scripts/editor_helpers.js in one javascript_tool call. Set `window.__K = <screenshot frame width> / window.innerWidth` (the file sets it for a 1568-pixel frame). After every fresh load, send the whole file again and set __K again: a reload clears the helpers, and sending only part of the file leaves __K undefined.
-- Send scripts/preflight.js and run `__preflight()`. Go on only when it returns ok: true.
+- Open the editor, then send the whole of scripts/editor_helpers.txt in one javascript_tool call. Set `window.__K = <screenshot frame width> / window.innerWidth` (the file sets it for a 1568-pixel frame). After every fresh load, send the whole file again and set __K again: a reload clears the helpers, and sending only part of the file leaves __K undefined.
+- Send scripts/preflight.txt and run `__preflight()`. Go on only when it returns ok: true.
 
 ### 2. Intake
 
@@ -58,7 +58,7 @@ If there is no file workspace, keep the manifest in the chat and use the fallbac
 
 ### 4. Prove
 
-- Reload the editor with a full page load: open its address without the part after #, since changing only that part does not reload the page. Then send editor_helpers.js again and set __K. If an "Error saving ... editing this activity in a different window" box appears, press Reload Page in it, paste again, then reload.
+- Reload the editor with a full page load: open its address without the part after #, since changing only that part does not reload the page. Then send editor_helpers.txt again and set __K. If an "Error saving ... editing this activity in a different window" box appears, press Reload Page in it, paste again, then reload.
 - Read back every script with `__readBack` (about 12 per call). Every hash must match the manifest and every lint count must be 0. Nothing counts as built until this sweep passes.
 
 ### 5. Test
@@ -86,5 +86,5 @@ On this path CL goes into the editor, not the chat, so the knowledge base's deli
 
 - references/amplify-editor.md: editor mechanics, selectors and pitfalls, with the dates they were seen.
 - references/build-manifest.md: the manifest format and a worked example.
-- scripts/editor_helpers.js: page helpers, unchanged from the builds they were proven in.
-- scripts/preflight.js: preflight and resume checks (UNVERIFIED).
+- scripts/editor_helpers.txt: page helpers (JavaScript kept as plain text; send the whole file as is), unchanged from the builds they were proven in.
+- scripts/preflight.txt: JavaScript kept as plain text; preflight and resume checks (UNVERIFIED).
